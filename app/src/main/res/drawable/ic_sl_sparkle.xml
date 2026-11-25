@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SL / Icon / sparkle, from the app's icon set (48 grid, 3.5 stroke). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:pathData="M24 5C25 17 30 23 43 24C30 25 25 31 24 43C23 31 18 25 5 24C18 23 23 17 24 5Z"
+        android:fillColor="#F4FBF6"
+        android:strokeColor="#F4FBF6"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

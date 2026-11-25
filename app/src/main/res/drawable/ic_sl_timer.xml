@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SL / Icon / timer, from the app's icon set (48 grid, 3.5 stroke). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:pathData="M39 27C39 35.2843 32.2843 42 24 42C15.7157 42 9 35.2843 9 27C9 18.7157 15.7157 12 24 12C32.2843 12 39 18.7157 39 27Z"
+        android:strokeColor="#F4FBF6"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M24 27V19M20 6H24M24 6H28M24 6V12"
+        android:strokeColor="#F4FBF6"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

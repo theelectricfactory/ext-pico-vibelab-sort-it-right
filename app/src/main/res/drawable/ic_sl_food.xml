@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SL / Icon / food, from the app's icon set (48 grid, 3.5 stroke). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:pathData="M24 16C18 10 9 13 10 24C11 35 17 42 24 39C31 42 37 35 38 24C39 13 30 10 24 16ZM24 16C24 11 26 8 30 6"
+        android:strokeColor="#F4FBF6"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

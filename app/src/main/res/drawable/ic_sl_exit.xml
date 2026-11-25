@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SL / Icon / exit, drawn to match the app's icon set (48 grid, 3.5 stroke): a door frame open
+     on the right, and an arrow leaving through it. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:pathData="M27 9H13C10.8 9 9 10.8 9 13V35C9 37.2 10.8 39 13 39H27"
+        android:strokeColor="#F4FBF6"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M20 24H40"
+        android:strokeColor="#F4FBF6"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M33 17L40 24L33 31"
+        android:strokeColor="#F4FBF6"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

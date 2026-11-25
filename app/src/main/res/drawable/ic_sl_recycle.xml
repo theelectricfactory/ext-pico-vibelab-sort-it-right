@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SL / Icon / recycle, from the app's icon set (48 grid, 3.5 stroke). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:pathData="M37 19C35.8706 16.6034 34.1265 14.5486 31.9452 13.0448C29.764 11.541 27.2233 10.6417 24.5817 10.4385C21.94 10.2353 19.2917 10.7354 16.9061 11.888C14.5205 13.0405 12.4827 14.8043 11 17"
+        android:strokeColor="#F4FBF6"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M10 9V17H18"
+        android:strokeColor="#F4FBF6"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M11 29C12.1294 31.3966 13.8735 33.4514 16.0548 34.9552C18.2361 36.459 20.7767 37.3583 23.4183 37.5615C26.06 37.7647 28.7083 37.2646 31.0939 36.112C33.4795 34.9595 35.5173 33.1957 37 31"
+        android:strokeColor="#F4FBF6"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M38 39V31H30"
+        android:strokeColor="#F4FBF6"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

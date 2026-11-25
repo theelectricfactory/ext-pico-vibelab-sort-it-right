@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SL / Icon / glass, from the app's icon set (48 grid, 3.5 stroke). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:pathData="M32 14H34V7H14V14H16M32 14H16M32 14C37 17 37 21 37 25V38C37 39.0609 36.5786 40.0783 35.8284 40.8284C35.0783 41.5786 34.0609 42 33 42H15C13.9391 42 12.9217 41.5786 12.1716 40.8284C11.4214 40.0783 11 39.0609 11 38V25C11 21 11 17 16 14"
+        android:strokeColor="#F4FBF6"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M17 24V33"
+        android:strokeColor="#F4FBF6"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

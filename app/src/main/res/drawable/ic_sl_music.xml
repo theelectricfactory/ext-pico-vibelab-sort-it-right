@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SL / Icon / music, from the app's icon set (48 grid, 3.5 stroke). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:pathData="M18 34V12L37 8V30"
+        android:strokeColor="#F4FBF6"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M18 34C18 36.4853 15.9853 38.5 13.5 38.5C11.0147 38.5 9 36.4853 9 34C9 31.5147 11.0147 29.5 13.5 29.5C15.9853 29.5 18 31.5147 18 34Z"
+        android:strokeColor="#F4FBF6"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M37 30C37 32.4853 34.9853 34.5 32.5 34.5C30.0147 34.5 28 32.4853 28 30C28 27.5147 30.0147 25.5 32.5 25.5C34.9853 25.5 37 27.5147 37 30Z"
+        android:strokeColor="#F4FBF6"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

@@ -1,0 +1,4747 @@
+{
+ "unidades": "metros",
+ "ejes": "glTF / PICO Spatial (+Y arriba). Transforms relativos a la base del eje central.",
+ "archivo_modelos": "PilaBasura_modelos.glb (un nodo por modelo, con transform identidad; se clona por nombre)",
+ "estructura": [
+  {
+   "nombre": "Eje_central",
+   "modelo": "Eje_central",
+   "position": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "nombre": "Bandeja_residuos",
+   "modelo": "Bandeja_residuos",
+   "position": [
+    0.0,
+    0.06,
+    -0.0
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "nombre": "Bandeja_textil",
+   "modelo": "Bandeja_textil",
+   "position": [
+    0.0,
+    0.368,
+    -0.0
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "nombre": "Bandeja_metal",
+   "modelo": "Bandeja_metal",
+   "position": [
+    0.0,
+    0.633,
+    -0.0
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "nombre": "Bandeja_vidrio",
+   "modelo": "Bandeja_vidrio",
+   "position": [
+    0.0,
+    0.904,
+    -0.0
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "nombre": "Bandeja_plastico",
+   "modelo": "Bandeja_plastico",
+   "position": [
+    0.0,
+    1.307,
+    -0.0
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "nombre": "Bandeja_organico",
+   "modelo": "Bandeja_organico",
+   "position": [
+    0.0,
+    1.752,
+    -0.0
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "nombre": "Bandeja_papel",
+   "modelo": "Bandeja_papel",
+   "position": [
+    0.0,
+    1.998,
+    -0.0
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.0,
+    -0.0,
+    1.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  }
+ ],
+ "objetos": [
+  {
+   "nombre": "P1_Residuos_bolsa_papas_01",
+   "modelo": "bolsa_papas_apoyada",
+   "bandeja": "P1_Residuos",
+   "position": [
+    0.2149,
+    0.06,
+    0.6304
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.38607,
+    -0.0,
+    0.92247
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_caja_pizza_01",
+   "modelo": "caja_pizza",
+   "bandeja": "P1_Residuos",
+   "position": [
+    -0.4821,
+    0.06,
+    0.5745
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.44858,
+    -0.0,
+    0.89374
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_caja_pizza_02",
+   "modelo": "caja_pizza",
+   "bandeja": "P1_Residuos",
+   "position": [
+    -0.5764,
+    0.1481,
+    0.46
+   ],
+   "rotation_xyzw": [
+    -0.03892,
+    -0.96387,
+    -0.04366,
+    0.25988
+   ],
+   "scale": [
+    1.1239,
+    1.1239,
+    1.1239
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_cepillo_dientes_01",
+   "modelo": "cepillo_dientes_01",
+   "bandeja": "P1_Residuos",
+   "position": [
+    -0.2058,
+    0.06,
+    0.9202
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.97422,
+    0.0,
+    0.22561
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_cepillo_dientes_02",
+   "modelo": "cepillo_dientes_02",
+   "bandeja": "P1_Residuos",
+   "position": [
+    0.0729,
+    0.06,
+    0.8878
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.99365,
+    0.0,
+    0.11249
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_cepillo_dientes_03",
+   "modelo": "cepillo_dientes_03",
+   "bandeja": "P1_Residuos",
+   "position": [
+    0.3516,
+    0.06,
+    0.8124
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.28696,
+    -0.0,
+    0.95794
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_cepillo_dientes_04",
+   "modelo": "cepillo_dientes_01",
+   "bandeja": "P1_Residuos",
+   "position": [
+    0.6298,
+    0.06,
+    -0.2034
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.99873,
+    0.0,
+    0.05037
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_cepillo_dientes_05",
+   "modelo": "cepillo_dientes_02",
+   "bandeja": "P1_Residuos",
+   "position": [
+    -0.4441,
+    0.06,
+    -0.0083
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.36193,
+    -0.0,
+    0.93221
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_cepillo_dientes_06",
+   "modelo": "cepillo_dientes_02",
+   "bandeja": "P1_Residuos",
+   "position": [
+    -0.6092,
+    0.06,
+    -0.4167
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.33905,
+    -0.0,
+    0.94077
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_cepillo_dientes_07",
+   "modelo": "cepillo_dientes_03",
+   "bandeja": "P1_Residuos",
+   "position": [
+    -0.2783,
+    0.06,
+    -0.7036
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.36359,
+    -0.0,
+    0.93156
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_cepillo_dientes_08",
+   "modelo": "cepillo_dientes_01",
+   "bandeja": "P1_Residuos",
+   "position": [
+    -0.412,
+    0.06,
+    -0.3027
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.2643,
+    -0.0,
+    0.96444
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_cepillo_dientes_09",
+   "modelo": "cepillo_dientes_02",
+   "bandeja": "P1_Residuos",
+   "position": [
+    -0.485,
+    0.06,
+    -0.1904
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.91715,
+    0.0,
+    0.39853
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_cepillo_dientes_10",
+   "modelo": "cepillo_dientes_01",
+   "bandeja": "P1_Residuos",
+   "position": [
+    0.1153,
+    0.06,
+    -0.0091
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.65053,
+    -0.0,
+    0.75948
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_cepillo_dientes_11",
+   "modelo": "cepillo_dientes_03",
+   "bandeja": "P1_Residuos",
+   "position": [
+    0.2699,
+    0.06,
+    -0.0681
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.02654,
+    -0.0,
+    0.99965
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_cepillo_dientes_12",
+   "modelo": "cepillo_dientes_03",
+   "bandeja": "P1_Residuos",
+   "position": [
+    0.4194,
+    0.06,
+    -0.3584
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.66798,
+    -0.0,
+    0.74418
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_cepillo_dientes_13",
+   "modelo": "cepillo_dientes_01",
+   "bandeja": "P1_Residuos",
+   "position": [
+    -0.2764,
+    0.06,
+    -0.0959
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.99309,
+    -0.0,
+    0.11733
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_cepillo_dientes_14",
+   "modelo": "cepillo_dientes_02",
+   "bandeja": "P1_Residuos",
+   "position": [
+    0.6697,
+    0.06,
+    -0.6408
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.83977,
+    0.0,
+    0.54295
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_cepillo_dientes_15",
+   "modelo": "cepillo_dientes_01",
+   "bandeja": "P1_Residuos",
+   "position": [
+    0.6542,
+    0.06,
+    -0.0224
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.56159,
+    -0.0,
+    0.82742
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_esponja_01",
+   "modelo": "esponja",
+   "bandeja": "P1_Residuos",
+   "position": [
+    -0.9212,
+    0.06,
+    0.2195
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.55743,
+    -0.0,
+    0.83022
+   ],
+   "scale": [
+    1.5,
+    1.5,
+    1.5
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_esponja_02",
+   "modelo": "esponja",
+   "bandeja": "P1_Residuos",
+   "position": [
+    -0.8562,
+    0.1125,
+    0.392
+   ],
+   "rotation_xyzw": [
+    -0.07885,
+    0.07885,
+    -0.7027,
+    0.7027
+   ],
+   "scale": [
+    1.5,
+    1.5,
+    1.5
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_esponja_03",
+   "modelo": "esponja",
+   "bandeja": "P1_Residuos",
+   "position": [
+    0.2163,
+    0.1125,
+    -0.3431
+   ],
+   "rotation_xyzw": [
+    -0.54141,
+    0.54141,
+    -0.45483,
+    0.45483
+   ],
+   "scale": [
+    1.5,
+    1.5,
+    1.5
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_esponja_04",
+   "modelo": "esponja",
+   "bandeja": "P1_Residuos",
+   "position": [
+    -0.028,
+    0.06,
+    -0.6565
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.00069,
+    -0.0,
+    1.0
+   ],
+   "scale": [
+    1.5,
+    1.5,
+    1.5
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_esponja_05",
+   "modelo": "esponja",
+   "bandeja": "P1_Residuos",
+   "position": [
+    0.4929,
+    0.06,
+    0.0334
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.97829,
+    0.0,
+    0.20722
+   ],
+   "scale": [
+    1.5,
+    1.5,
+    1.5
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_esponja_06",
+   "modelo": "esponja",
+   "bandeja": "P1_Residuos",
+   "position": [
+    0.8044,
+    0.1125,
+    -0.2048
+   ],
+   "rotation_xyzw": [
+    0.6066,
+    -0.6066,
+    -0.36336,
+    0.36336
+   ],
+   "scale": [
+    1.5,
+    1.5,
+    1.5
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_esponja_07",
+   "modelo": "esponja",
+   "bandeja": "P1_Residuos",
+   "position": [
+    -0.2592,
+    0.1125,
+    -0.5281
+   ],
+   "rotation_xyzw": [
+    -0.7027,
+    0.7027,
+    -0.07879,
+    0.07879
+   ],
+   "scale": [
+    1.5,
+    1.5,
+    1.5
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_taza_01",
+   "modelo": "taza",
+   "bandeja": "P1_Residuos",
+   "position": [
+    0.4176,
+    0.06,
+    0.6769
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.7601,
+    0.0,
+    0.6498
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_taza_02",
+   "modelo": "taza",
+   "bandeja": "P1_Residuos",
+   "position": [
+    0.5745,
+    0.06,
+    0.3058
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.97399,
+    -0.0,
+    0.2266
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_taza_03",
+   "modelo": "taza",
+   "bandeja": "P1_Residuos",
+   "position": [
+    0.3715,
+    0.06,
+    -0.5919
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.99719,
+    -0.0,
+    0.07494
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_taza_04",
+   "modelo": "taza",
+   "bandeja": "P1_Residuos",
+   "position": [
+    0.3364,
+    0.06,
+    0.245
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.96531,
+    0.0,
+    0.26109
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_vaso_cafe_tapa_01",
+   "modelo": "vaso_cafe_tapa",
+   "bandeja": "P1_Residuos",
+   "position": [
+    -0.1861,
+    0.06,
+    0.6742
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.42269,
+    -0.0,
+    0.90628
+   ],
+   "scale": [
+    1.495,
+    1.495,
+    1.495
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_vaso_cafe_tapa_02",
+   "modelo": "vaso_cafe_tapa",
+   "bandeja": "P1_Residuos",
+   "position": [
+    0.0288,
+    0.1133,
+    0.2772
+   ],
+   "rotation_xyzw": [
+    0.27593,
+    -0.27593,
+    -0.65105,
+    0.65105
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_vaso_papel_01",
+   "modelo": "vaso_papel",
+   "bandeja": "P1_Residuos",
+   "position": [
+    -0.0439,
+    0.06,
+    0.6924
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.14943,
+    -0.0,
+    0.98877
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_vaso_papel_02",
+   "modelo": "vaso_papel",
+   "bandeja": "P1_Residuos",
+   "position": [
+    -0.0097,
+    0.1136,
+    0.5829
+   ],
+   "rotation_xyzw": [
+    -0.70695,
+    0.70695,
+    -0.01478,
+    0.01478
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_vaso_papel_03",
+   "modelo": "vaso_papel",
+   "bandeja": "P1_Residuos",
+   "position": [
+    -0.0252,
+    0.06,
+    0.2481
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.98252,
+    0.0,
+    0.18615
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_vaso_papel_04",
+   "modelo": "vaso_papel",
+   "bandeja": "P1_Residuos",
+   "position": [
+    0.6038,
+    0.1136,
+    0.6116
+   ],
+   "rotation_xyzw": [
+    0.21766,
+    -0.21766,
+    -0.67277,
+    0.67277
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_vaso_papel_05",
+   "modelo": "vaso_papel",
+   "bandeja": "P1_Residuos",
+   "position": [
+    -0.0492,
+    0.06,
+    -0.4512
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.91148,
+    -0.0,
+    0.41134
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_vaso_papel_06",
+   "modelo": "vaso_papel",
+   "bandeja": "P1_Residuos",
+   "position": [
+    0.1954,
+    0.1136,
+    -0.7049
+   ],
+   "rotation_xyzw": [
+    -0.44412,
+    0.44412,
+    -0.55023,
+    0.55023
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_vaso_papel_07",
+   "modelo": "vaso_papel",
+   "bandeja": "P1_Residuos",
+   "position": [
+    -0.413,
+    0.06,
+    -0.4556
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.02974,
+    -0.0,
+    0.99956
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_vaso_papel_08",
+   "modelo": "vaso_papel",
+   "bandeja": "P1_Residuos",
+   "position": [
+    -0.8335,
+    0.06,
+    -0.2457
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.8061,
+    -0.0,
+    0.59177
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_vaso_papel_09",
+   "modelo": "vaso_papel",
+   "bandeja": "P1_Residuos",
+   "position": [
+    0.7011,
+    0.06,
+    -0.4712
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.92345,
+    -0.0,
+    0.38372
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_vaso_papel_10",
+   "modelo": "vaso_papel",
+   "bandeja": "P1_Residuos",
+   "position": [
+    -0.1247,
+    0.06,
+    -0.0447
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.59922,
+    -0.0,
+    0.80058
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_vaso_papel_11",
+   "modelo": "vaso_papel",
+   "bandeja": "P1_Residuos",
+   "position": [
+    0.1377,
+    0.06,
+    -0.5156
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.07412,
+    -0.0,
+    0.99725
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_vaso_papel_12",
+   "modelo": "vaso_papel",
+   "bandeja": "P1_Residuos",
+   "position": [
+    0.7907,
+    0.1136,
+    0.1019
+   ],
+   "rotation_xyzw": [
+    -0.61422,
+    0.61422,
+    -0.35034,
+    0.35034
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_vaso_papel_13",
+   "modelo": "vaso_papel",
+   "bandeja": "P1_Residuos",
+   "position": [
+    0.3824,
+    0.06,
+    -0.7835
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.64938,
+    -0.0,
+    0.76046
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_vaso_papel_14",
+   "modelo": "vaso_papel",
+   "bandeja": "P1_Residuos",
+   "position": [
+    -0.5919,
+    0.1136,
+    -0.0341
+   ],
+   "rotation_xyzw": [
+    0.67659,
+    -0.67659,
+    -0.20548,
+    0.20548
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_vaso_papel_15",
+   "modelo": "vaso_papel",
+   "bandeja": "P1_Residuos",
+   "position": [
+    -0.9582,
+    0.06,
+    0.0049
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.99736,
+    -0.0,
+    0.07255
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P1_Residuos_vaso_papel_16",
+   "modelo": "vaso_papel",
+   "bandeja": "P1_Residuos",
+   "position": [
+    0.7417,
+    0.06,
+    0.4459
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.93231,
+    0.0,
+    0.36167
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P2_Textil_camisa_01",
+   "modelo": "camisa",
+   "bandeja": "P2_Textil",
+   "position": [
+    0.7031,
+    0.368,
+    0.2422
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.75443,
+    0.0,
+    0.65638
+   ],
+   "scale": [
+    1.25,
+    1.25,
+    1.25
+   ]
+  },
+  {
+   "nombre": "P2_Textil_camiseta_01",
+   "modelo": "camiseta_estilizada",
+   "bandeja": "P2_Textil",
+   "position": [
+    0.426,
+    0.368,
+    -0.4232
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.83581,
+    0.0,
+    0.54902
+   ],
+   "scale": [
+    1.125,
+    1.125,
+    1.125
+   ]
+  },
+  {
+   "nombre": "P2_Textil_camiseta_02",
+   "modelo": "camiseta_estilizada",
+   "bandeja": "P2_Textil",
+   "position": [
+    -0.1047,
+    0.368,
+    -0.2982
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.03725,
+    -0.0,
+    0.99931
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "nombre": "P2_Textil_frazada_enrollada_01",
+   "modelo": "frazada_enrollada",
+   "bandeja": "P2_Textil",
+   "position": [
+    0.1871,
+    0.368,
+    -0.0753
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.44727,
+    -0.0,
+    0.8944
+   ],
+   "scale": [
+    0.9964,
+    0.9964,
+    0.9964
+   ]
+  },
+  {
+   "nombre": "P2_Textil_frazada_enrollada_02",
+   "modelo": "frazada_enrollada",
+   "bandeja": "P2_Textil",
+   "position": [
+    -0.172,
+    0.368,
+    -0.6707
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.65937,
+    -0.0,
+    0.75182
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P2_Textil_frazada_enrollada_03",
+   "modelo": "frazada_enrollada",
+   "bandeja": "P2_Textil",
+   "position": [
+    -0.7644,
+    0.368,
+    -0.0766
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.96627,
+    -0.0,
+    0.25753
+   ],
+   "scale": [
+    0.9964,
+    0.9964,
+    0.9964
+   ]
+  },
+  {
+   "nombre": "P2_Textil_frazada_enrollada_04",
+   "modelo": "frazada_enrollada",
+   "bandeja": "P2_Textil",
+   "position": [
+    -0.6318,
+    0.368,
+    0.207
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.21256,
+    -0.0,
+    0.97715
+   ],
+   "scale": [
+    0.9964,
+    0.9964,
+    0.9964
+   ]
+  },
+  {
+   "nombre": "P2_Textil_frazada_enrollada_05",
+   "modelo": "frazada_enrollada",
+   "bandeja": "P2_Textil",
+   "position": [
+    -0.3816,
+    0.368,
+    0.0207
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.64339,
+    -0.0,
+    0.76553
+   ],
+   "scale": [
+    0.9964,
+    0.9964,
+    0.9964
+   ]
+  },
+  {
+   "nombre": "P2_Textil_frazada_enrollada_06",
+   "modelo": "frazada_enrollada",
+   "bandeja": "P2_Textil",
+   "position": [
+    0.1354,
+    0.368,
+    0.7248
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.9248,
+    -0.0,
+    0.38046
+   ],
+   "scale": [
+    0.9964,
+    0.9964,
+    0.9964
+   ]
+  },
+  {
+   "nombre": "P2_Textil_pantalon_jean_01",
+   "modelo": "pantalon_jean_gris",
+   "bandeja": "P2_Textil",
+   "position": [
+    0.34,
+    0.368,
+    0.0806
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.43457,
+    -0.0,
+    0.90064
+   ],
+   "scale": [
+    1.17,
+    1.17,
+    1.17
+   ]
+  },
+  {
+   "nombre": "P2_Textil_pantalon_jean_02",
+   "modelo": "pantalon_jean",
+   "bandeja": "P2_Textil",
+   "position": [
+    0.1186,
+    0.3929,
+    -0.6099
+   ],
+   "rotation_xyzw": [
+    -0.09078,
+    0.86369,
+    -0.05182,
+    0.49306
+   ],
+   "scale": [
+    0.936,
+    0.936,
+    0.936
+   ]
+  },
+  {
+   "nombre": "P2_Textil_zapatilla_01",
+   "modelo": "zapatilla",
+   "bandeja": "P2_Textil",
+   "position": [
+    -0.3771,
+    0.368,
+    -0.5135
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.92963,
+    0.0,
+    0.36849
+   ],
+   "scale": [
+    1.066,
+    1.066,
+    1.066
+   ]
+  },
+  {
+   "nombre": "P2_Textil_zapatilla_02",
+   "modelo": "zapatilla",
+   "bandeja": "P2_Textil",
+   "position": [
+    -0.6189,
+    0.368,
+    -0.3503
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.96902,
+    0.0,
+    0.24698
+   ],
+   "scale": [
+    1.066,
+    1.066,
+    1.066
+   ]
+  },
+  {
+   "nombre": "P2_Textil_zapatilla_03",
+   "modelo": "zapatilla",
+   "bandeja": "P2_Textil",
+   "position": [
+    -0.2967,
+    0.3681,
+    0.3612
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.42005,
+    -0.0,
+    0.9075
+   ],
+   "scale": [
+    1.066,
+    1.066,
+    1.066
+   ]
+  },
+  {
+   "nombre": "P2_Textil_zapatilla_04",
+   "modelo": "zapatilla",
+   "bandeja": "P2_Textil",
+   "position": [
+    -0.0759,
+    0.3681,
+    0.554
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.91796,
+    -0.0,
+    0.39667
+   ],
+   "scale": [
+    1.066,
+    1.066,
+    1.066
+   ]
+  },
+  {
+   "nombre": "P3_Metal_lata_bebida_01",
+   "modelo": "lata_bebida",
+   "bandeja": "P3_Metal",
+   "position": [
+    -0.2941,
+    0.633,
+    -0.2429
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.97284,
+    0.0,
+    0.23148
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P3_Metal_lata_bebida_02",
+   "modelo": "lata_bebida",
+   "bandeja": "P3_Metal",
+   "position": [
+    -0.566,
+    0.6759,
+    -0.0943
+   ],
+   "rotation_xyzw": [
+    -0.20658,
+    0.20658,
+    -0.67626,
+    0.67626
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P3_Metal_lata_bebida_03",
+   "modelo": "lata_bebida",
+   "bandeja": "P3_Metal",
+   "position": [
+    -0.247,
+    0.633,
+    -0.117
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.94311,
+    0.0,
+    0.33247
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P3_Metal_lata_bebida_04",
+   "modelo": "lata_bebida",
+   "bandeja": "P3_Metal",
+   "position": [
+    -0.5402,
+    0.6759,
+    0.052
+   ],
+   "rotation_xyzw": [
+    0.3752,
+    -0.3752,
+    -0.59935,
+    0.59935
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P3_Metal_lata_bebida_05",
+   "modelo": "lata_bebida",
+   "bandeja": "P3_Metal",
+   "position": [
+    -0.3691,
+    0.6759,
+    0.2176
+   ],
+   "rotation_xyzw": [
+    0.19168,
+    -0.19168,
+    -0.68063,
+    0.68063
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P3_Metal_lata_bebida_06",
+   "modelo": "lata_bebida",
+   "bandeja": "P3_Metal",
+   "position": [
+    -0.2059,
+    0.633,
+    0.2164
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.71208,
+    -0.0,
+    0.70209
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P3_Metal_lata_bebida_07",
+   "modelo": "lata_bebida",
+   "bandeja": "P3_Metal",
+   "position": [
+    -0.4346,
+    0.6759,
+    0.3687
+   ],
+   "rotation_xyzw": [
+    -0.02213,
+    0.02213,
+    -0.70676,
+    0.70676
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P3_Metal_lata_bebida_08",
+   "modelo": "lata_bebida",
+   "bandeja": "P3_Metal",
+   "position": [
+    0.3521,
+    0.633,
+    0.0566
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.99749,
+    0.0,
+    0.07082
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P3_Metal_lata_bebida_09",
+   "modelo": "lata_bebida",
+   "bandeja": "P3_Metal",
+   "position": [
+    -0.2099,
+    0.6759,
+    -0.4177
+   ],
+   "rotation_xyzw": [
+    0.34279,
+    -0.34279,
+    -0.61846,
+    0.61846
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P3_Metal_lata_bebida_10",
+   "modelo": "lata_bebida",
+   "bandeja": "P3_Metal",
+   "position": [
+    0.2099,
+    0.633,
+    -0.2736
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.20187,
+    -0.0,
+    0.97941
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P3_Metal_lata_bebida_11",
+   "modelo": "lata_bebida",
+   "bandeja": "P3_Metal",
+   "position": [
+    -0.0588,
+    0.6759,
+    -0.6724
+   ],
+   "rotation_xyzw": [
+    -0.12705,
+    0.12705,
+    -0.6956,
+    0.6956
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P3_Metal_lata_bebida_12",
+   "modelo": "lata_bebida",
+   "bandeja": "P3_Metal",
+   "position": [
+    0.4758,
+    0.633,
+    0.2091
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.63618,
+    -0.0,
+    0.77154
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P3_Metal_lata_bebida_13",
+   "modelo": "lata_bebida",
+   "bandeja": "P3_Metal",
+   "position": [
+    0.0539,
+    0.6759,
+    -0.2077
+   ],
+   "rotation_xyzw": [
+    0.44397,
+    -0.44397,
+    -0.55036,
+    0.55036
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P3_Metal_lata_bebida_14",
+   "modelo": "lata_bebida",
+   "bandeja": "P3_Metal",
+   "position": [
+    0.0452,
+    0.6759,
+    -0.3847
+   ],
+   "rotation_xyzw": [
+    -0.18677,
+    0.18677,
+    -0.682,
+    0.682
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P3_Metal_lata_bebida_15",
+   "modelo": "lata_bebida",
+   "bandeja": "P3_Metal",
+   "position": [
+    0.2519,
+    0.633,
+    0.5565
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.32484,
+    -0.0,
+    0.94577
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P3_Metal_lata_bebida_16",
+   "modelo": "lata_bebida",
+   "bandeja": "P3_Metal",
+   "position": [
+    0.5849,
+    0.6759,
+    -0.2012
+   ],
+   "rotation_xyzw": [
+    0.31874,
+    -0.31874,
+    -0.63119,
+    0.63119
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P3_Metal_lata_bebida_17",
+   "modelo": "lata_bebida",
+   "bandeja": "P3_Metal",
+   "position": [
+    0.0183,
+    0.6759,
+    0.6122
+   ],
+   "rotation_xyzw": [
+    -0.59661,
+    0.59661,
+    -0.37954,
+    0.37954
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P3_Metal_lata_bebida_18",
+   "modelo": "lata_bebida",
+   "bandeja": "P3_Metal",
+   "position": [
+    -0.2028,
+    0.633,
+    -0.6577
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.27073,
+    -0.0,
+    0.96265
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P3_Metal_lata_bebida_19",
+   "modelo": "lata_bebida",
+   "bandeja": "P3_Metal",
+   "position": [
+    0.1085,
+    0.633,
+    0.2923
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.21538,
+    -0.0,
+    0.97653
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P3_Metal_lata_bebida_20",
+   "modelo": "lata_bebida",
+   "bandeja": "P3_Metal",
+   "position": [
+    0.2643,
+    0.633,
+    0.2191
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.87955,
+    0.0,
+    0.47582
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P3_Metal_lata_bebida_21",
+   "modelo": "lata_bebida",
+   "bandeja": "P3_Metal",
+   "position": [
+    0.3983,
+    0.633,
+    0.4786
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.26568,
+    -0.0,
+    0.96406
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P3_Metal_lata_conserva_01",
+   "modelo": "lata_conserva",
+   "bandeja": "P3_Metal",
+   "position": [
+    -0.4306,
+    0.633,
+    -0.4535
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.26445,
+    -0.0,
+    0.9644
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P3_Metal_lata_conserva_02",
+   "modelo": "lata_conserva",
+   "bandeja": "P3_Metal",
+   "position": [
+    -0.4954,
+    0.633,
+    -0.2577
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.32241,
+    -0.0,
+    0.9466
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P3_Metal_lata_conserva_03",
+   "modelo": "lata_conserva",
+   "bandeja": "P3_Metal",
+   "position": [
+    -0.2964,
+    0.633,
+    0.0258
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.6464,
+    -0.0,
+    0.763
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P3_Metal_lata_conserva_04",
+   "modelo": "lata_conserva",
+   "bandeja": "P3_Metal",
+   "position": [
+    -0.3125,
+    0.633,
+    0.4981
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.31216,
+    -0.0,
+    0.95003
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P3_Metal_lata_conserva_05",
+   "modelo": "lata_conserva",
+   "bandeja": "P3_Metal",
+   "position": [
+    -0.196,
+    0.633,
+    0.5949
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.91756,
+    0.0,
+    0.3976
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P3_Metal_lata_conserva_06",
+   "modelo": "lata_conserva",
+   "bandeja": "P3_Metal",
+   "position": [
+    0.1115,
+    0.633,
+    0.4263
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.89466,
+    -0.0,
+    0.44676
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P3_Metal_lata_conserva_07",
+   "modelo": "lata_conserva",
+   "bandeja": "P3_Metal",
+   "position": [
+    0.325,
+    0.633,
+    0.3642
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.87499,
+    -0.0,
+    0.48415
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P3_Metal_lata_conserva_08",
+   "modelo": "lata_conserva",
+   "bandeja": "P3_Metal",
+   "position": [
+    0.2611,
+    0.633,
+    -0.143
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.99877,
+    0.0,
+    0.04967
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P3_Metal_lata_conserva_09",
+   "modelo": "lata_conserva",
+   "bandeja": "P3_Metal",
+   "position": [
+    0.0614,
+    0.633,
+    0.1606
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.55361,
+    -0.0,
+    0.83277
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P3_Metal_lata_conserva_10",
+   "modelo": "lata_conserva",
+   "bandeja": "P3_Metal",
+   "position": [
+    0.2714,
+    0.633,
+    0.693
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.25484,
+    -0.0,
+    0.96698
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P3_Metal_lata_conserva_11",
+   "modelo": "lata_conserva",
+   "bandeja": "P3_Metal",
+   "position": [
+    0.4418,
+    0.633,
+    -0.3605
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.98656,
+    0.0,
+    0.16342
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P3_Metal_lata_conserva_12",
+   "modelo": "lata_conserva",
+   "bandeja": "P3_Metal",
+   "position": [
+    0.5561,
+    0.633,
+    0.0267
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.98388,
+    -0.0,
+    0.17881
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P3_Metal_lata_grande_01",
+   "modelo": "lata_grande",
+   "bandeja": "P3_Metal",
+   "position": [
+    -0.1167,
+    0.633,
+    0.4173
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.82161,
+    0.0,
+    0.57005
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P3_Metal_lata_grande_02",
+   "modelo": "lata_grande",
+   "bandeja": "P3_Metal",
+   "position": [
+    0.2462,
+    0.633,
+    -0.5078
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.29018,
+    -0.0,
+    0.95697
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_botella_ketchup_01",
+   "modelo": "botella_ketchup",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    -0.046,
+    0.904,
+    0.6401
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.98726,
+    0.0,
+    0.1591
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_botella_ketchup_02",
+   "modelo": "botella_ketchup",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    0.5168,
+    0.904,
+    -0.2845
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.9246,
+    0.0,
+    0.38094
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_botella_ketchup_03",
+   "modelo": "botella_ketchup",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    -0.2657,
+    0.904,
+    -0.5309
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.7878,
+    -0.0,
+    0.61593
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_botella_ketchup_04",
+   "modelo": "botella_ketchup",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    0.4776,
+    0.904,
+    -0.5388
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.87063,
+    -0.0,
+    0.49194
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_botella_ketchup_05",
+   "modelo": "botella_ketchup",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    0.2336,
+    0.904,
+    -0.3991
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.72148,
+    -0.0,
+    0.69243
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_botella_vino_01",
+   "modelo": "botella_vino",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    -0.0056,
+    0.904,
+    0.5701
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.30901,
+    -0.0,
+    0.95106
+   ],
+   "scale": [
+    0.975,
+    0.975,
+    0.975
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_botella_vino_02",
+   "modelo": "botella_vino",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    0.0938,
+    0.904,
+    0.3478
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.67293,
+    -0.0,
+    0.73971
+   ],
+   "scale": [
+    0.975,
+    0.975,
+    0.975
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_botella_vino_03",
+   "modelo": "botella_vino",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    0.1342,
+    0.904,
+    0.2779
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.60413,
+    -0.0,
+    0.79688
+   ],
+   "scale": [
+    0.975,
+    0.975,
+    0.975
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_botella_vino_04",
+   "modelo": "botella_vino",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    0.3997,
+    0.9425,
+    0.3193
+   ],
+   "rotation_xyzw": [
+    -0.65231,
+    0.65231,
+    -0.27294,
+    0.27294
+   ],
+   "scale": [
+    1.04,
+    1.04,
+    1.04
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_botella_vino_05",
+   "modelo": "botella_vino",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    0.3472,
+    0.904,
+    0.0092
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.85952,
+    0.0,
+    0.5111
+   ],
+   "scale": [
+    0.975,
+    0.975,
+    0.975
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_botella_vino_06",
+   "modelo": "botella_vino",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    0.3684,
+    0.904,
+    -0.1277
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.06057,
+    -0.0,
+    0.99816
+   ],
+   "scale": [
+    0.975,
+    0.975,
+    0.975
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_botella_vino_07",
+   "modelo": "botella_vino",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    0.3598,
+    0.904,
+    -0.2633
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.11261,
+    -0.0,
+    0.99364
+   ],
+   "scale": [
+    0.975,
+    0.975,
+    0.975
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_botella_vino_08",
+   "modelo": "botella_vino",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    0.4567,
+    0.904,
+    -0.4311
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.66837,
+    -0.0,
+    0.74383
+   ],
+   "scale": [
+    0.975,
+    0.975,
+    0.975
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_botella_vino_09",
+   "modelo": "botella_vino",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    0.1088,
+    0.904,
+    -0.3373
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.11116,
+    -0.0,
+    0.9938
+   ],
+   "scale": [
+    0.975,
+    0.975,
+    0.975
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_botella_vino_10",
+   "modelo": "botella_vino",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    0.3032,
+    0.904,
+    -0.51
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.33451,
+    -0.0,
+    0.94239
+   ],
+   "scale": [
+    0.975,
+    0.975,
+    0.975
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_botella_vino_11",
+   "modelo": "botella_vino",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    0.1751,
+    0.904,
+    -0.6478
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.9977,
+    0.0,
+    0.06772
+   ],
+   "scale": [
+    0.975,
+    0.975,
+    0.975
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_botella_vino_12",
+   "modelo": "botella_vino",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    -0.1967,
+    0.904,
+    -0.3675
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.72599,
+    -0.0,
+    0.68771
+   ],
+   "scale": [
+    0.975,
+    0.975,
+    0.975
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_botella_vino_13",
+   "modelo": "botella_vino",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    -0.2288,
+    0.904,
+    0.1585
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.87494,
+    -0.0,
+    0.48424
+   ],
+   "scale": [
+    0.975,
+    0.975,
+    0.975
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_botella_vino_14",
+   "modelo": "botella_vino",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    -0.5686,
+    0.904,
+    0.3468
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.90612,
+    -0.0,
+    0.42302
+   ],
+   "scale": [
+    0.975,
+    0.975,
+    0.975
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_botella_vino_15",
+   "modelo": "botella_vino",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    -0.1751,
+    0.904,
+    -0.1266
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.93438,
+    0.0,
+    0.35627
+   ],
+   "scale": [
+    0.975,
+    0.975,
+    0.975
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_botella_vino_16",
+   "modelo": "botella_vino",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    -0.1691,
+    0.904,
+    0.3939
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.88781,
+    0.0,
+    0.4602
+   ],
+   "scale": [
+    0.975,
+    0.975,
+    0.975
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_botella_vino_17",
+   "modelo": "botella_vino",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    -0.0429,
+    0.904,
+    -0.4386
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.18166,
+    -0.0,
+    0.98336
+   ],
+   "scale": [
+    0.975,
+    0.975,
+    0.975
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_botella_vino_18",
+   "modelo": "botella_vino",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    -0.3872,
+    0.904,
+    -0.082
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.73382,
+    0.0,
+    0.67934
+   ],
+   "scale": [
+    0.975,
+    0.975,
+    0.975
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_botella_vino_19",
+   "modelo": "botella_vino",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    0.0889,
+    0.904,
+    -0.5353
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.89072,
+    -0.0,
+    0.45455
+   ],
+   "scale": [
+    0.975,
+    0.975,
+    0.975
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_botella_vino_20",
+   "modelo": "botella_vino",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    -0.1085,
+    0.904,
+    0.1036
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.4456,
+    -0.0,
+    0.89523
+   ],
+   "scale": [
+    0.975,
+    0.975,
+    0.975
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_botella_vino_21",
+   "modelo": "botella_vino",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    -0.2387,
+    0.904,
+    -0.0294
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.80441,
+    0.0,
+    0.59408
+   ],
+   "scale": [
+    0.975,
+    0.975,
+    0.975
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_botella_vino_22",
+   "modelo": "botella_vino",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    0.154,
+    0.904,
+    -0.1801
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.60671,
+    -0.0,
+    0.79493
+   ],
+   "scale": [
+    0.975,
+    0.975,
+    0.975
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_botella_vino_23",
+   "modelo": "botella_vino",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    -0.6117,
+    0.904,
+    0.0121
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.7689,
+    0.0,
+    0.63937
+   ],
+   "scale": [
+    0.975,
+    0.975,
+    0.975
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_botella_vino_24",
+   "modelo": "botella_vino",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    0.1337,
+    0.904,
+    -0.0762
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.29546,
+    -0.0,
+    0.95536
+   ],
+   "scale": [
+    0.975,
+    0.975,
+    0.975
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_botella_vino_25",
+   "modelo": "botella_vino",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    -0.6043,
+    0.904,
+    -0.1942
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.96614,
+    -0.0,
+    0.25803
+   ],
+   "scale": [
+    0.975,
+    0.975,
+    0.975
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_botella_vino_26",
+   "modelo": "botella_vino",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    -0.2407,
+    0.904,
+    0.6079
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.87336,
+    -0.0,
+    0.48708
+   ],
+   "scale": [
+    0.975,
+    0.975,
+    0.975
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_botella_vino_27",
+   "modelo": "botella_vino",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    -0.5426,
+    0.904,
+    -0.2923
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.96683,
+    0.0,
+    0.25544
+   ],
+   "scale": [
+    0.975,
+    0.975,
+    0.975
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_botella_vino_28",
+   "modelo": "botella_vino",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    -0.2141,
+    0.904,
+    -0.6255
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.78059,
+    0.0,
+    0.62505
+   ],
+   "scale": [
+    0.975,
+    0.975,
+    0.975
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_botella_vino_29",
+   "modelo": "botella_vino",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    -0.3374,
+    0.904,
+    -0.4428
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.75553,
+    0.0,
+    0.65511
+   ],
+   "scale": [
+    0.975,
+    0.975,
+    0.975
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_frasco_mermelada_01",
+   "modelo": "frasco_mermelada",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    0.1166,
+    0.904,
+    0.6593
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.5413,
+    -0.0,
+    0.84083
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_frasco_mermelada_02",
+   "modelo": "frasco_mermelada",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    0.2463,
+    0.904,
+    0.585
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.6657,
+    -0.0,
+    0.74622
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_frasco_mermelada_03",
+   "modelo": "frasco_mermelada",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    0.0726,
+    0.904,
+    0.4848
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.92839,
+    0.0,
+    0.37162
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_frasco_mermelada_04",
+   "modelo": "frasco_mermelada",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    0.4129,
+    0.904,
+    0.1963
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.50618,
+    -0.0,
+    0.86243
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_frasco_mermelada_05",
+   "modelo": "frasco_mermelada",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    0.4775,
+    0.904,
+    0.0844
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.99172,
+    0.0,
+    0.12845
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_frasco_mermelada_06",
+   "modelo": "frasco_mermelada",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    0.5229,
+    0.904,
+    -0.0945
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.45172,
+    -0.0,
+    0.89216
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_frasco_mermelada_07",
+   "modelo": "frasco_mermelada",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    -0.0856,
+    0.904,
+    -0.6846
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.89897,
+    -0.0,
+    0.43801
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_frasco_mermelada_08",
+   "modelo": "frasco_mermelada",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    -0.3245,
+    0.904,
+    -0.3034
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.51335,
+    -0.0,
+    0.85818
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_frasco_mermelada_09",
+   "modelo": "frasco_mermelada",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    -0.0471,
+    0.904,
+    -0.2363
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.32558,
+    -0.0,
+    0.94551
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_frasco_mermelada_10",
+   "modelo": "frasco_mermelada",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    -0.3848,
+    0.904,
+    -0.2066
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.10906,
+    -0.0,
+    0.99404
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_frasco_mermelada_11",
+   "modelo": "frasco_mermelada",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    -0.4007,
+    0.904,
+    0.0747
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.2633,
+    -0.0,
+    0.96471
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_frasco_mermelada_12",
+   "modelo": "frasco_mermelada",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    -0.4789,
+    0.904,
+    0.2312
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.86374,
+    0.0,
+    0.50394
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_frasco_mermelada_13",
+   "modelo": "frasco_mermelada",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    -0.1008,
+    0.904,
+    0.279
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.29164,
+    -0.0,
+    0.95653
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P4_Vidrio_frasco_mermelada_14",
+   "modelo": "frasco_mermelada",
+   "bandeja": "P4_Vidrio",
+   "position": [
+    -0.2537,
+    0.904,
+    0.4747
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.52011,
+    -0.0,
+    0.8541
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P5_Plastico_botella_agua_01",
+   "modelo": "botella_agua",
+   "bandeja": "P5_Plastico",
+   "position": [
+    0.4242,
+    1.307,
+    -0.3953
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.99235,
+    0.0,
+    0.12343
+   ],
+   "scale": [
+    1.365,
+    1.365,
+    1.365
+   ]
+  },
+  {
+   "nombre": "P5_Plastico_botella_agua_02",
+   "modelo": "botella_agua",
+   "bandeja": "P5_Plastico",
+   "position": [
+    0.1968,
+    1.3556,
+    -0.3499
+   ],
+   "rotation_xyzw": [
+    -0.21803,
+    0.21803,
+    -0.67265,
+    0.67265
+   ],
+   "scale": [
+    1.43,
+    1.43,
+    1.43
+   ]
+  },
+  {
+   "nombre": "P5_Plastico_botella_agua_03",
+   "modelo": "botella_agua",
+   "bandeja": "P5_Plastico",
+   "position": [
+    0.1779,
+    1.307,
+    -0.504
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.47553,
+    -0.0,
+    0.8797
+   ],
+   "scale": [
+    1.365,
+    1.365,
+    1.365
+   ]
+  },
+  {
+   "nombre": "P5_Plastico_botella_agua_04",
+   "modelo": "botella_agua",
+   "bandeja": "P5_Plastico",
+   "position": [
+    0.0263,
+    1.3556,
+    -0.398
+   ],
+   "rotation_xyzw": [
+    0.38848,
+    -0.38848,
+    -0.59083,
+    0.59083
+   ],
+   "scale": [
+    1.43,
+    1.43,
+    1.43
+   ]
+  },
+  {
+   "nombre": "P5_Plastico_botella_agua_05",
+   "modelo": "botella_agua",
+   "bandeja": "P5_Plastico",
+   "position": [
+    0.5331,
+    1.307,
+    0.009
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.9855,
+    -0.0,
+    0.16965
+   ],
+   "scale": [
+    1.365,
+    1.365,
+    1.365
+   ]
+  },
+  {
+   "nombre": "P5_Plastico_botella_agua_06",
+   "modelo": "botella_agua",
+   "bandeja": "P5_Plastico",
+   "position": [
+    -0.4656,
+    1.307,
+    0.35
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.63167,
+    -0.0,
+    0.77524
+   ],
+   "scale": [
+    1.365,
+    1.365,
+    1.365
+   ]
+  },
+  {
+   "nombre": "P5_Plastico_botella_agua_07",
+   "modelo": "botella_agua",
+   "bandeja": "P5_Plastico",
+   "position": [
+    0.2075,
+    1.307,
+    0.4047
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.97671,
+    -0.0,
+    0.21455
+   ],
+   "scale": [
+    1.365,
+    1.365,
+    1.365
+   ]
+  },
+  {
+   "nombre": "P5_Plastico_botella_agua_08",
+   "modelo": "botella_agua",
+   "bandeja": "P5_Plastico",
+   "position": [
+    0.5249,
+    1.307,
+    -0.3189
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.9359,
+    -0.0,
+    0.35228
+   ],
+   "scale": [
+    1.365,
+    1.365,
+    1.365
+   ]
+  },
+  {
+   "nombre": "P5_Plastico_botella_aplastada_01",
+   "modelo": "botella_aplastada",
+   "bandeja": "P5_Plastico",
+   "position": [
+    -0.1115,
+    1.307,
+    -0.2879
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.06667,
+    -0.0,
+    0.99778
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P5_Plastico_botella_aplastada_02",
+   "modelo": "botella_aplastada",
+   "bandeja": "P5_Plastico",
+   "position": [
+    -0.2693,
+    1.307,
+    -0.1583
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.81829,
+    0.0,
+    0.57481
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P5_Plastico_botella_aplastada_03",
+   "modelo": "botella_aplastada",
+   "bandeja": "P5_Plastico",
+   "position": [
+    -0.3708,
+    1.307,
+    0.0598
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.93113,
+    0.0,
+    0.36469
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P5_Plastico_botella_leche_01",
+   "modelo": "botella_leche",
+   "bandeja": "P5_Plastico",
+   "position": [
+    0.0409,
+    1.307,
+    -0.5223
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.95228,
+    0.0,
+    0.30521
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P5_Plastico_botella_leche_02",
+   "modelo": "botella_leche",
+   "bandeja": "P5_Plastico",
+   "position": [
+    0.1225,
+    1.307,
+    -0.0381
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.25659,
+    -0.0,
+    0.96652
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P5_Plastico_botella_shampoo_01",
+   "modelo": "botella_shampoo",
+   "bandeja": "P5_Plastico",
+   "position": [
+    -0.0906,
+    1.307,
+    -0.5264
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.93934,
+    0.0,
+    0.343
+   ],
+   "scale": [
+    1.105,
+    1.105,
+    1.105
+   ]
+  },
+  {
+   "nombre": "P5_Plastico_botella_shampoo_02",
+   "modelo": "botella_shampoo",
+   "bandeja": "P5_Plastico",
+   "position": [
+    -0.1734,
+    1.307,
+    -0.5016
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.06332,
+    -0.0,
+    0.99799
+   ],
+   "scale": [
+    1.105,
+    1.105,
+    1.105
+   ]
+  },
+  {
+   "nombre": "P5_Plastico_botella_shampoo_03",
+   "modelo": "botella_shampoo",
+   "bandeja": "P5_Plastico",
+   "position": [
+    -0.2321,
+    1.307,
+    -0.2809
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.25209,
+    -0.0,
+    0.9677
+   ],
+   "scale": [
+    1.105,
+    1.105,
+    1.105
+   ]
+  },
+  {
+   "nombre": "P5_Plastico_botella_shampoo_04",
+   "modelo": "botella_shampoo",
+   "bandeja": "P5_Plastico",
+   "position": [
+    -0.454,
+    1.307,
+    -0.1506
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.7032,
+    -0.0,
+    0.71099
+   ],
+   "scale": [
+    1.105,
+    1.105,
+    1.105
+   ]
+  },
+  {
+   "nombre": "P5_Plastico_botella_shampoo_05",
+   "modelo": "botella_shampoo",
+   "bandeja": "P5_Plastico",
+   "position": [
+    -0.527,
+    1.307,
+    -0.2336
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.83868,
+    -0.0,
+    0.54463
+   ],
+   "scale": [
+    1.105,
+    1.105,
+    1.105
+   ]
+  },
+  {
+   "nombre": "P5_Plastico_botella_shampoo_06",
+   "modelo": "botella_shampoo",
+   "bandeja": "P5_Plastico",
+   "position": [
+    0.4263,
+    1.307,
+    0.091
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.56769,
+    -0.0,
+    0.82325
+   ],
+   "scale": [
+    1.105,
+    1.105,
+    1.105
+   ]
+  },
+  {
+   "nombre": "P5_Plastico_botella_shampoo_07",
+   "modelo": "botella_shampoo",
+   "bandeja": "P5_Plastico",
+   "position": [
+    -0.5992,
+    1.307,
+    0.3107
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.99771,
+    0.0,
+    0.06766
+   ],
+   "scale": [
+    1.105,
+    1.105,
+    1.105
+   ]
+  },
+  {
+   "nombre": "P5_Plastico_botella_shampoo_08",
+   "modelo": "botella_shampoo",
+   "bandeja": "P5_Plastico",
+   "position": [
+    0.2592,
+    1.307,
+    0.0968
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.11246,
+    -0.0,
+    0.99366
+   ],
+   "scale": [
+    1.105,
+    1.105,
+    1.105
+   ]
+  },
+  {
+   "nombre": "P5_Plastico_botella_shampoo_09",
+   "modelo": "botella_shampoo",
+   "bandeja": "P5_Plastico",
+   "position": [
+    0.278,
+    1.307,
+    0.3229
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.85466,
+    -0.0,
+    0.51919
+   ],
+   "scale": [
+    1.105,
+    1.105,
+    1.105
+   ]
+  },
+  {
+   "nombre": "P5_Plastico_botella_shampoo_10",
+   "modelo": "botella_shampoo",
+   "bandeja": "P5_Plastico",
+   "position": [
+    -0.1676,
+    1.307,
+    0.2995
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.52379,
+    -0.0,
+    0.85184
+   ],
+   "scale": [
+    1.105,
+    1.105,
+    1.105
+   ]
+  },
+  {
+   "nombre": "P5_Plastico_botella_shampoo_11",
+   "modelo": "botella_shampoo",
+   "bandeja": "P5_Plastico",
+   "position": [
+    0.0594,
+    1.307,
+    0.1818
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.57507,
+    -0.0,
+    0.8181
+   ],
+   "scale": [
+    1.105,
+    1.105,
+    1.105
+   ]
+  },
+  {
+   "nombre": "P5_Plastico_botella_shampoo_12",
+   "modelo": "botella_shampoo",
+   "bandeja": "P5_Plastico",
+   "position": [
+    0.6085,
+    1.307,
+    -0.154
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.69295,
+    -0.0,
+    0.72098
+   ],
+   "scale": [
+    1.105,
+    1.105,
+    1.105
+   ]
+  },
+  {
+   "nombre": "P5_Plastico_botella_shampoo_13",
+   "modelo": "botella_shampoo",
+   "bandeja": "P5_Plastico",
+   "position": [
+    -0.2742,
+    1.307,
+    0.4744
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.94254,
+    -0.0,
+    0.33409
+   ],
+   "scale": [
+    1.105,
+    1.105,
+    1.105
+   ]
+  },
+  {
+   "nombre": "P5_Plastico_botella_shampoo_14",
+   "modelo": "botella_shampoo",
+   "bandeja": "P5_Plastico",
+   "position": [
+    0.383,
+    1.307,
+    0.3451
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.92213,
+    0.0,
+    0.38689
+   ],
+   "scale": [
+    1.105,
+    1.105,
+    1.105
+   ]
+  },
+  {
+   "nombre": "P5_Plastico_botella_shampoo_15",
+   "modelo": "botella_shampoo",
+   "bandeja": "P5_Plastico",
+   "position": [
+    -0.5548,
+    1.307,
+    0.1176
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.24127,
+    -0.0,
+    0.97046
+   ],
+   "scale": [
+    1.105,
+    1.105,
+    1.105
+   ]
+  },
+  {
+   "nombre": "P5_Plastico_botella_shampoo_16",
+   "modelo": "botella_shampoo",
+   "bandeja": "P5_Plastico",
+   "position": [
+    0.4333,
+    1.307,
+    -0.2174
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.95311,
+    -0.0,
+    0.30263
+   ],
+   "scale": [
+    1.105,
+    1.105,
+    1.105
+   ]
+  },
+  {
+   "nombre": "P5_Plastico_botella_shampoo_17",
+   "modelo": "botella_shampoo",
+   "bandeja": "P5_Plastico",
+   "position": [
+    0.2214,
+    1.307,
+    0.5578
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.93076,
+    -0.0,
+    0.36564
+   ],
+   "scale": [
+    1.105,
+    1.105,
+    1.105
+   ]
+  },
+  {
+   "nombre": "P5_Plastico_botella_shampoo_18",
+   "modelo": "botella_shampoo",
+   "bandeja": "P5_Plastico",
+   "position": [
+    0.0038,
+    1.307,
+    0.0098
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.21001,
+    -0.0,
+    0.9777
+   ],
+   "scale": [
+    1.105,
+    1.105,
+    1.105
+   ]
+  },
+  {
+   "nombre": "P5_Plastico_botella_shampoo_19",
+   "modelo": "botella_shampoo",
+   "bandeja": "P5_Plastico",
+   "position": [
+    -0.1354,
+    1.307,
+    0.445
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.21977,
+    -0.0,
+    0.97555
+   ],
+   "scale": [
+    1.105,
+    1.105,
+    1.105
+   ]
+  },
+  {
+   "nombre": "P5_Plastico_botella_shampoo_20",
+   "modelo": "botella_shampoo",
+   "bandeja": "P5_Plastico",
+   "position": [
+    0.0983,
+    1.307,
+    0.3845
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.39423,
+    -0.0,
+    0.91901
+   ],
+   "scale": [
+    1.105,
+    1.105,
+    1.105
+   ]
+  },
+  {
+   "nombre": "P5_Plastico_frasco_crema_01",
+   "modelo": "frasco_crema",
+   "bandeja": "P5_Plastico",
+   "position": [
+    -0.0513,
+    1.307,
+    -0.4635
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.96127,
+    -0.0,
+    0.27562
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P5_Plastico_frasco_crema_02",
+   "modelo": "frasco_crema",
+   "bandeja": "P5_Plastico",
+   "position": [
+    -0.3285,
+    1.307,
+    -0.06
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.26247,
+    -0.0,
+    0.96494
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P5_Plastico_frasco_crema_03",
+   "modelo": "frasco_crema",
+   "bandeja": "P5_Plastico",
+   "position": [
+    -0.4227,
+    1.307,
+    -0.3238
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.2593,
+    -0.0,
+    0.9658
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P5_Plastico_frasco_crema_04",
+   "modelo": "frasco_crema",
+   "bandeja": "P5_Plastico",
+   "position": [
+    -0.0021,
+    1.307,
+    0.3831
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.86092,
+    -0.0,
+    0.50874
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P5_Plastico_frasco_crema_05",
+   "modelo": "frasco_crema",
+   "bandeja": "P5_Plastico",
+   "position": [
+    -0.0878,
+    1.307,
+    0.101
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.2522,
+    -0.0,
+    0.96768
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P5_Plastico_frasco_crema_06",
+   "modelo": "frasco_crema",
+   "bandeja": "P5_Plastico",
+   "position": [
+    0.1704,
+    1.307,
+    0.1183
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.12293,
+    -0.0,
+    0.99242
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P5_Plastico_frasco_crema_07",
+   "modelo": "frasco_crema",
+   "bandeja": "P5_Plastico",
+   "position": [
+    -0.2391,
+    1.307,
+    -0.434
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.03791,
+    -0.0,
+    0.99928
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P5_Plastico_frasco_crema_08",
+   "modelo": "frasco_crema",
+   "bandeja": "P5_Plastico",
+   "position": [
+    -0.3166,
+    1.307,
+    -0.3401
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.99996,
+    0.0,
+    0.00874
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P6_Organico_cascara_banana_01",
+   "modelo": "cascara_banana",
+   "bandeja": "P6_Organico",
+   "position": [
+    -0.2949,
+    1.752,
+    0.1773
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.52006,
+    -0.0,
+    0.85413
+   ],
+   "scale": [
+    0.65,
+    0.65,
+    0.65
+   ]
+  },
+  {
+   "nombre": "P6_Organico_cascara_banana_02",
+   "modelo": "cascara_banana",
+   "bandeja": "P6_Organico",
+   "position": [
+    0.3255,
+    1.752,
+    0.0111
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.99222,
+    -0.0,
+    0.12452
+   ],
+   "scale": [
+    1.1562,
+    1.1562,
+    1.1562
+   ]
+  },
+  {
+   "nombre": "P6_Organico_cascara_huevo_01",
+   "modelo": "cascara_huevo",
+   "bandeja": "P6_Organico",
+   "position": [
+    0.2071,
+    1.7573,
+    0.472
+   ],
+   "rotation_xyzw": [
+    -0.01806,
+    -0.8844,
+    -0.27063,
+    0.37984
+   ],
+   "scale": [
+    1.885,
+    1.885,
+    1.885
+   ]
+  },
+  {
+   "nombre": "P6_Organico_cascara_huevo_02",
+   "modelo": "cascara_huevo",
+   "bandeja": "P6_Organico",
+   "position": [
+    0.2888,
+    1.752,
+    0.4737
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.56447,
+    -0.0,
+    0.82545
+   ],
+   "scale": [
+    1.885,
+    1.885,
+    1.885
+   ]
+  },
+  {
+   "nombre": "P6_Organico_cascara_huevo_03",
+   "modelo": "cascara_huevo",
+   "bandeja": "P6_Organico",
+   "position": [
+    0.4446,
+    1.7555,
+    0.3624
+   ],
+   "rotation_xyzw": [
+    0.16503,
+    -0.63168,
+    0.14004,
+    0.7444
+   ],
+   "scale": [
+    1.885,
+    1.885,
+    1.885
+   ]
+  },
+  {
+   "nombre": "P6_Organico_cascara_huevo_04",
+   "modelo": "cascara_huevo",
+   "bandeja": "P6_Organico",
+   "position": [
+    -0.1337,
+    1.7791,
+    -0.3107
+   ],
+   "rotation_xyzw": [
+    -0.07839,
+    -0.77646,
+    -0.25965,
+    0.56881
+   ],
+   "scale": [
+    1.885,
+    1.885,
+    1.885
+   ]
+  },
+  {
+   "nombre": "P6_Organico_corazon_manzana_01",
+   "modelo": "corazon_manzana",
+   "bandeja": "P6_Organico",
+   "position": [
+    -0.495,
+    1.752,
+    0.0485
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.90328,
+    0.0,
+    0.42905
+   ],
+   "scale": [
+    1.137,
+    1.137,
+    1.137
+   ]
+  },
+  {
+   "nombre": "P6_Organico_corazon_manzana_02",
+   "modelo": "corazon_manzana",
+   "bandeja": "P6_Organico",
+   "position": [
+    -0.4818,
+    1.7884,
+    0.1933
+   ],
+   "rotation_xyzw": [
+    0.38732,
+    -0.38732,
+    -0.5916,
+    0.5916
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P6_Organico_corazon_manzana_03",
+   "modelo": "corazon_manzana",
+   "bandeja": "P6_Organico",
+   "position": [
+    0.0966,
+    1.752,
+    0.0456
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.71141,
+    0.0,
+    0.70278
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P6_Organico_corazon_manzana_04",
+   "modelo": "corazon_manzana",
+   "bandeja": "P6_Organico",
+   "position": [
+    0.4841,
+    1.752,
+    0.2088
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.95136,
+    -0.0,
+    0.3081
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P6_Organico_corazon_manzana_05",
+   "modelo": "corazon_manzana",
+   "bandeja": "P6_Organico",
+   "position": [
+    -0.0336,
+    1.752,
+    -0.3005
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.6764,
+    -0.0,
+    0.73653
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P6_Organico_corazon_manzana_06",
+   "modelo": "corazon_manzana",
+   "bandeja": "P6_Organico",
+   "position": [
+    -0.028,
+    1.752,
+    -0.4946
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.83519,
+    0.0,
+    0.54996
+   ],
+   "scale": [
+    1.137,
+    1.137,
+    1.137
+   ]
+  },
+  {
+   "nombre": "P6_Organico_corazon_manzana_07",
+   "modelo": "corazon_manzana",
+   "bandeja": "P6_Organico",
+   "position": [
+    -0.3765,
+    1.752,
+    -0.4401
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.93108,
+    0.0,
+    0.36482
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P6_Organico_corazon_manzana_08",
+   "modelo": "corazon_manzana",
+   "bandeja": "P6_Organico",
+   "position": [
+    -0.4853,
+    1.752,
+    -0.4447
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.99085,
+    0.0,
+    0.13497
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P6_Organico_corazon_manzana_09",
+   "modelo": "corazon_manzana",
+   "bandeja": "P6_Organico",
+   "position": [
+    0.5769,
+    1.752,
+    0.0501
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.40194,
+    -0.0,
+    0.91567
+   ],
+   "scale": [
+    1.137,
+    1.137,
+    1.137
+   ]
+  },
+  {
+   "nombre": "P6_Organico_corazon_manzana_10",
+   "modelo": "corazon_manzana",
+   "bandeja": "P6_Organico",
+   "position": [
+    -0.0888,
+    1.752,
+    -0.0874
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.39122,
+    -0.0,
+    0.9203
+   ],
+   "scale": [
+    1.137,
+    1.137,
+    1.137
+   ]
+  },
+  {
+   "nombre": "P6_Organico_manzana_01",
+   "modelo": "manzana",
+   "bandeja": "P6_Organico",
+   "position": [
+    -0.5282,
+    1.752,
+    -0.1317
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.89695,
+    -0.0,
+    0.44213
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P6_Organico_manzana_02",
+   "modelo": "manzana",
+   "bandeja": "P6_Organico",
+   "position": [
+    -0.4264,
+    1.752,
+    -0.0946
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.45764,
+    -0.0,
+    0.88914
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P6_Organico_manzana_03",
+   "modelo": "manzana",
+   "bandeja": "P6_Organico",
+   "position": [
+    -0.2686,
+    1.752,
+    -0.1212
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.76633,
+    -0.0,
+    0.64245
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P6_Organico_manzana_04",
+   "modelo": "manzana",
+   "bandeja": "P6_Organico",
+   "position": [
+    -0.2086,
+    1.752,
+    -0.4533
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.87061,
+    -0.0,
+    0.49197
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P6_Organico_pasto_01",
+   "modelo": "pasto",
+   "bandeja": "P6_Organico",
+   "position": [
+    0.0943,
+    1.752,
+    0.3749
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.38858,
+    -0.0,
+    0.92142
+   ],
+   "scale": [
+    0.78,
+    0.78,
+    0.78
+   ]
+  },
+  {
+   "nombre": "P6_Organico_pasto_02",
+   "modelo": "pasto",
+   "bandeja": "P6_Organico",
+   "position": [
+    0.1448,
+    1.752,
+    -0.2678
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.33938,
+    -0.0,
+    0.94065
+   ],
+   "scale": [
+    0.78,
+    0.78,
+    0.78
+   ]
+  },
+  {
+   "nombre": "P7_Papel_caja_carton_01",
+   "modelo": "caja_carton",
+   "bandeja": "P7_Papel",
+   "position": [
+    -0.2425,
+    1.998,
+    -0.2495
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.46721,
+    -0.0,
+    0.88415
+   ],
+   "scale": [
+    0.728,
+    0.728,
+    0.728
+   ]
+  },
+  {
+   "nombre": "P7_Papel_caja_cereal_01",
+   "modelo": "caja_cereal",
+   "bandeja": "P7_Papel",
+   "position": [
+    -0.2108,
+    1.998,
+    0.3318
+   ],
+   "rotation_xyzw": [
+    -0.0,
+    -0.90521,
+    0.0,
+    0.42496
+   ],
+   "scale": [
+    1.495,
+    1.495,
+    1.495
+   ]
+  },
+  {
+   "nombre": "P7_Papel_caja_huevos_01",
+   "modelo": "caja_huevos",
+   "bandeja": "P7_Papel",
+   "position": [
+    0.3511,
+    2.1425,
+    -0.1722
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.56066,
+    -0.0,
+    0.82804
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P7_Papel_caja_jugo_01",
+   "modelo": "caja_jugo",
+   "bandeja": "P7_Papel",
+   "position": [
+    -0.0514,
+    1.998,
+    -0.0194
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.63272,
+    -0.0,
+    0.77438
+   ],
+   "scale": [
+    1.495,
+    1.495,
+    1.495
+   ]
+  },
+  {
+   "nombre": "P7_Papel_maple_huevos_01",
+   "modelo": "maple_huevos_vacio",
+   "bandeja": "P7_Papel",
+   "position": [
+    0.051,
+    1.998,
+    -0.4821
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.71018,
+    -0.0,
+    0.70402
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P7_Papel_papel_arrugado_01",
+   "modelo": "papel_arrugado",
+   "bandeja": "P7_Papel",
+   "position": [
+    -0.0773,
+    1.998,
+    -0.5215
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.49359,
+    -0.0,
+    0.8697
+   ],
+   "scale": [
+    1.04,
+    1.04,
+    1.04
+   ]
+  },
+  {
+   "nombre": "P7_Papel_papel_arrugado_02",
+   "modelo": "papel_arrugado",
+   "bandeja": "P7_Papel",
+   "position": [
+    -0.2797,
+    1.998,
+    0.1541
+   ],
+   "rotation_xyzw": [
+    0.0,
+    0.99955,
+    -0.0,
+    0.03003
+   ],
+   "scale": [
+    1.04,
+    1.04,
+    1.04
+   ]
+  },
+  {
+   "nombre": "P7_Papel_pila_diarios_01",
+   "modelo": "pila_diarios_01",
+   "bandeja": "P7_Papel",
+   "position": [
+    0.5537,
+    1.998,
+    0.1431
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.02366,
+    -0.0,
+    0.99972
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P7_Papel_pila_diarios_02",
+   "modelo": "pila_diarios_02",
+   "bandeja": "P7_Papel",
+   "position": [
+    0.1124,
+    1.998,
+    0.3788
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.07761,
+    -0.0,
+    0.99698
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  },
+  {
+   "nombre": "P7_Papel_pila_diarios_03",
+   "modelo": "pila_diarios_03",
+   "bandeja": "P7_Papel",
+   "position": [
+    0.3631,
+    1.998,
+    -0.1809
+   ],
+   "rotation_xyzw": [
+    0.0,
+    -0.02012,
+    -0.0,
+    0.9998
+   ],
+   "scale": [
+    1.3,
+    1.3,
+    1.3
+   ]
+  }
+ ]
+}

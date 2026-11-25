@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SL / Icon / lock, from the app's icon set (48 grid, 3.5 stroke). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:pathData="M16 21H32C34.7614 21 37 23.2386 37 26V35C37 37.7614 34.7614 40 32 40H16C13.2386 40 11 37.7614 11 35V26C11 23.2386 13.2386 21 16 21Z"
+        android:strokeColor="#F4FBF6"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M17 21V16C17 14.1435 17.7375 12.363 19.0503 11.0503C20.363 9.7375 22.1435 9 24 9C25.8565 9 27.637 9.7375 28.9497 11.0503C30.2625 12.363 31 14.1435 31 16V21"
+        android:strokeColor="#F4FBF6"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

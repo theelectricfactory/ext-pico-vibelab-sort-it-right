@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SL / Icon / settings, drawn to match the app's icon set (48 grid, 3.5 stroke). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:pathData="M36 24A12 12 0 1 1 12 24A12 12 0 1 1 36 24Z"
+        android:strokeColor="#F4FBF6"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M29 24A5 5 0 1 1 19 24A5 5 0 1 1 29 24Z"
+        android:strokeColor="#F4FBF6"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M36 24H41M24 36V41M12 24H7M24 12V7M32.49 32.49L36.02 36.02M15.51 32.49L11.98 36.02M15.51 15.51L11.98 11.98M32.49 15.51L36.02 11.98"
+        android:strokeColor="#F4FBF6"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

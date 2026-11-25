@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SL / Icon / metal, from the app's icon set (48 grid, 3.5 stroke). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:pathData="M13 11C13 12.0609 14.1589 13.0783 16.2218 13.8284C18.2847 14.5786 21.0826 15 24 15C26.9174 15 29.7153 14.5786 31.7782 13.8284C33.8411 13.0783 35 12.0609 35 11M13 11C13 9.93913 14.1589 8.92172 16.2218 8.17157C18.2847 7.42143 21.0826 7 24 7C26.9174 7 29.7153 7.42143 31.7782 8.17157C33.8411 8.92172 35 9.93913 35 11M13 11V18M35 11V18M13 18V37C13 38.0609 14.1589 39.0783 16.2218 39.8284C18.2847 40.5786 21.0826 41 24 41C26.9174 41 29.7153 40.5786 31.7782 39.8284C33.8411 39.0783 35 38.0609 35 37V18M13 18C13 19.0609 14.1589 20.0783 16.2218 20.8284C18.2847 21.5786 21.0826 22 24 22C26.9174 22 29.7153 21.5786 31.7782 20.8284C33.8411 20.0783 35 19.0609 35 18"
+        android:strokeColor="#F4FBF6"
+        android:strokeWidth="3.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>
