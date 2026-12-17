@@ -9,7 +9,7 @@ android {
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.pico.theelectricfactory.vibelab.sortitright"
+        applicationId = "com.theelectricfactory.vibelab.sortitright"
         minSdk = 35
         targetSdk = 35
         versionCode = 1

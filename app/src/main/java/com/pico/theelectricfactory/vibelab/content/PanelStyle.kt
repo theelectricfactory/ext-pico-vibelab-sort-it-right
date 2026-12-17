@@ -387,7 +387,6 @@ internal val LocalTapSound = staticCompositionLocalOf<() -> Unit> { {} }
  * Primary is the lime-to-mint gradient sitting on a 6 px green lip; pressed, the lip collapses to 2 px
  * and the fill darkens. Secondary is a light frosted pill with a thin white rim. Hover is drawn by PICO
  * OS ([spatialHoverEffect]), which the design calls "glow + rim".
- *
  */
 @Composable
 internal fun SlButton(
